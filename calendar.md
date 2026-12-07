@@ -12,28 +12,27 @@ feel free to open a [pull request here](https://github.com/aosp-devs/aosp-devs.o
 ## Upcoming Events
 
 
+### FOSDEM (in-person and remote)
 
+* Link: [FOSDEM'27](https://fosdem.org/2027/)
+* Date: 30 & 31 January 2027
+* Location: Brussels, Europe
+* Schedule for devrooms: [FOSS on mobile](https://fosdem.org/2027/schedule/track/foss_on_mobile/)
+  and [Mainline linux on mobile](https://fosdem.org/2027/schedule/track/mainline-linux-on-mobile/)
+
+
+## Past events
+
+This list contains past events since december 2025.
 
 
 ### AOSP and AAOS November Meetup (online)
 
 * Link: [The AOSP and AAOS November Meetup](/meetup/2026-11-meetup.html)
 * Date and time: Wednesday 18<sup>th</sup> November 2026 19:00, to 20:30 CET (UTC+1)
-* Location: online with Jitsi
+* Recordings are available on [The November 2026 Meetup](/meetup/2026-11-meetup.html)
+   * Talk: Noctua: On-Device AI on Android with ExecuTorch
 
-
-### FOSDEM (in-person and remote)
-
-* Link: [FOSDEM'27](https://fosdem.org/2027/)
-* Date: 30 & 31 January 2027
-* Location: Brussels, Europe
-* CfP: [FOSS on Mobile devroom](https://lists.fosdem.org/hyperkitty/list/fosdem@lists.fosdem.org/thread/NSCBBGPD2HPXTDOSMU2NUP37RWLH2D3Y/)
-  Submission open until 22nd November
-
-
-## Past events
-
-This list contains past events since december 2025.
 
 ### Open Source Summit Europe (in-person)
 
